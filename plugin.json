@@ -1,0 +1,17 @@
+{
+  "name": "agr-eudr-geolocation-polygon-trace",
+  "displayName": "Chuẩn bị tọa độ đa giác (Polygon Geolocation) đáp ứng quy định EUDR châu Âu",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/agr-eudr-geolocation-polygon-trace",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Chuẩn bị tọa độ đa giác (Polygon Geolocation) đáp ứng quy định EUDR châu Âu - doanh nghiệp xuất khẩu cà phê, cao su | AI Skill Nông nghiệp OCOP & ESG",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill agr-eudr-geolocation-polygon-trace cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho agr-eudr-geolocation-polygon-trace"
+  ]
+}
